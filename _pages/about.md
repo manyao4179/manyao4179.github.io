@@ -19,7 +19,19 @@ redirect_from:
 
 I received my Ph.D. from Xi’an Jiaotong University in December 2023, under the supervision of Professor Guangshe Zhao. From January 2024 to December 2026, I completed my postdoctoral training at the Brain-inspired Computing Laboratory, Institute of Automation, Chinese Academy of Sciences (CASIA), led by Professor [Guoqi Li](https://casialiguoqi.github.io/). In December 2026, I joined the School of AI for Science, Peking University Shenzhen Graduate School, as a tenure-track Assistant Professor, working with Boya Distinguished Professor [Yonghong Tian](https://scholar.google.com/citations?user=fn6hJx0AAAAJ&hl=en) at the AI for Science Computing Laboratory. My research interests span dendritic computation, NeuroAI, spiking neural networks, and AI for Science, with applications in areas such as embodied intelligence and brain–computer interfaces (BCIs).
 
-I recruit 2 Ph.D. students and 3–5 Master's students each year. I also welcome motivated interns working on AI, computational neuroscience, embodied intelligence, brain–computer interfaces (BCIs), and related areas.
+I recruit 2 Ph.D. students and 3–5 Master's students each year. I also welcome motivated interns.
+
+<span class='anchor' id='research-interests'></span>
+
+# 🔬 Research Interests
+
+My research focuses on brain-inspired intelligence, aiming to understand the brain's computational principles and develop next-generation intelligent systems. My research interests include, but are not limited to:
+
+1. **Dendritic Computation**: Understanding how neuronal morphology and dendritic dynamics shape neural computation.
+2. **NeuroAI**: Bridging neuroscience and artificial intelligence to develop brain-inspired computational models and architectures.
+3. **Spiking Neural Networks**: Developing efficient, scalable, and biologically plausible spiking neural networks.
+4. **AI for Science**: Developing AI methods and models to accelerate scientific discovery.
+5. **NeuroAI-driven Applications**: Exploring brain-inspired intelligence for embodied intelligence, brain–computer interfaces (BCIs), and other emerging applications.
 
 # 📝 Representative Publications 
 [1] [Dendritic computation bridges neuroscience and foundation models](https://doi.org/10.1038/s41467-026-77929-8), **Man Yao**, Yuqi Pan, Yiran Zhong, Shijie Mei, Zhen Qin, Kexin Wang, Jiakui Hu, Siyu Ding, Tianxiang Hu, Yanbin Huang, Siyuan Xu, Lei Deng, Zhong Zheng, Mingqiang Huang, Xuyang Shen, Ning-Long Xu, Yachuang Hu, Yuhong Chou, Peng Zhou, Guoliang Sun, Ning Qiao, Junjie Yan, Bo Xu, Guoqi Li, **Nature Communications 2026 (Featured Article)**.
@@ -52,4 +64,35 @@ I recruit 2 Ph.D. students and 3–5 Master's students each year. I also welcome
 
 [15] [Efficient Spiking Neural Networks with Autapse-Enhanced Temporal Coding](https://doi.org/10.1145/3767308.3834986), Yan Wang, Yongqiang Ma, **Man Yao**, Jingwen Fu, Guoqi Li, Xuetao Zhang, **ACM MM 2026 (Outstanding Paper Award, Acceptance Rate: 1.2%)**.
 
+<span class='anchor' id='join-us'></span>
 
+# 🎓 Join Us
+
+I am recruiting motivated, talented students and interns to join our research team at the School of AI for Science, Peking University Shenzhen Graduate School.
+
+**Ph.D. and Master's Students**
+
+Each year, I have openings for:
+- **2 Ph.D. students**
+- **3–5 Master's students**
+
+**Research Interns**
+
+I also welcome applications from motivated undergraduate and graduate students interested in:
+- Artificial Intelligence (AI)
+- Computational Neuroscience and NeuroAI
+- Dendritic Computation
+- Embodied Intelligence
+- Brain–Computer Interfaces (BCIs)
+
+**What We Offer**
+- Opportunities to work on cutting-edge interdisciplinary research.
+- Close mentorship and collaboration in a supportive research environment.
+- Opportunities to publish in leading journals and conferences.
+- Opportunities to collaborate with researchers in neuroscience, AI, and related fields.
+
+**How to Apply**
+
+If you are interested in joining us, please email me your CV, academic background, and a brief description of your research interests.
+
+I look forward to hearing from you!
