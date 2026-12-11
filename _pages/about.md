@@ -19,7 +19,7 @@ redirect_from:
 
 I received my Ph.D. from Xi’an Jiaotong University in December 2023, under the supervision of Professor Guangshe Zhao. From January 2024 to December 2026, I completed my postdoctoral training at the Brain-inspired Computing Laboratory, Institute of Automation, Chinese Academy of Sciences (CASIA), led by Professor [Guoqi Li](https://casialiguoqi.github.io/). In December 2026, I joined the School of AI for Science, Peking University Shenzhen Graduate School, as a tenure-track Assistant Professor, working with Boya Distinguished Professor [Yonghong Tian](https://scholar.google.com/citations?user=fn6hJx0AAAAJ&hl=en) at the AI for Science Computing Laboratory. My research interests span dendritic computation, NeuroAI, spiking neural networks, and AI for Science, with applications in embodied intelligence and brain–computer interfaces (BCIs).
 
-I recruit 2 Ph.D. students and 3–5 Master's students each year. I also welcome motivated interns. Please feel free to contact me via email at 706435948@qq.com for any inquiries about joining the team.
+I recruit 1-2 Ph.D. students and 3–5 Master's students each year. I also welcome motivated interns. Please feel free to contact me via email at 706435948@qq.com for any inquiries about joining the team.
 
 <span class='anchor' id='research-interests'></span>
 
