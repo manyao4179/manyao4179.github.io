@@ -23,9 +23,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Man Yao"
   avatar           : "images/manyao-512x512.png"
-  bio              : "Tenure-track Assistant Professor"
+  bio              : "Tenure-track Assistant Professor, School of AI for Science, Peking University"
   location         : "ShenZhen, GuangZhou, China"
-  employer         : "School of AI for Science, Peking University"
+  employer         : "AI4S-PKU"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=eE4vvp0AAAAJ&hl=en"
   email            : "man.yao@ia.ac.cn"
