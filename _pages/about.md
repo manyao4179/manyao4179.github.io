@@ -73,7 +73,7 @@ I am recruiting motivated, talented students and interns to join our research te
 **Ph.D. and Master's Students**
 
 Each year, I have openings for:
-- **2 Ph.D. students**
+- **1-2 Ph.D. students**
 - **3–5 Master's students**
 
 **Research Interns**
